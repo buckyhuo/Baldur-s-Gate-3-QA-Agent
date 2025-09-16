@@ -1,0 +1,18 @@
+# Core dependencies
+streamlit==1.38.0
+langchain==0.3.0
+langchain-community==0.3.0
+python-dotenv==1.0.1
+
+# LLM integration
+langchain-siliconflow==0.2.0
+
+# Search capabilities
+tavily-python==0.5.0
+
+# Additional utilities
+requests==2.32.3
+typing-extensions==4.12.2
+pydantic==2.8.2
+numpy==1.26.4
+pandas==2.2.2
